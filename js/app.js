@@ -67,7 +67,7 @@
   $('#tvCanales').textContent = TV.canales + '.';
   $('#tvAdicional').textContent = TV.adicionalInstalacion;
   $('#tvSolo').textContent = TV.soloTvInstalacion;
-  $('#tvDestacados').innerHTML = TV.destacados.map(c => '<li>' + c + '</li>').join('') + '<li>Y mucho más</li>';
+  $('#tvDestacados').innerHTML = TV.destacados.map(c => '<li>' + c + '</li>').join('') ;
   $('#tvGrilla').textContent = TV.notaGrilla;
 
   /* ---------- Cobertura ---------- */

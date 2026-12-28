@@ -56,8 +56,8 @@ const TV = {
   precios: [9990, 12990, 15990, 18990],          // 1, 2, 3 y 4 decos
   soloTvInstalacion: 'Instalación desde $25.000 hasta 2 decodificadores.',
   adicionalInstalacion: 'Instalación desde $10.000 hasta 2 decodificadores (cada deco adicional $5.000), más el proporcional del mes.',
-  canales: 'Más de 110 canales, más de 90 en HD',
-  destacados: ['Todos los canales nacionales en HD', 'TNT Sports Premium', 'Los 4 ESPN', 'Fox Sports Premium', 'Pack Star', 'Pack HBO'],
+  canales: '113 canales en total',
+  destacados: ['🇨🇱 Nacionales en HD', '⚽ Deportes', '🎬 Películas y series', '🧸 Infantiles', '📰 Noticias', '🌎 Documentales y cultura', '🎵 Música', '🌐 Internacionales'],
   notaGrilla: 'Los canales los entrega el gremio que administra los derechos de transmisión, por eso la grilla puede cambiar.'
 };
 
