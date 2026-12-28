@@ -57,7 +57,7 @@ const TV = {
   soloTvInstalacion: 'Instalación desde $25.000 hasta 2 decodificadores.',
   adicionalInstalacion: 'Instalación desde $10.000 hasta 2 decodificadores (cada deco adicional $5.000), más el proporcional del mes.',
   canales: '113 canales en total',
-  destacados: ['🇨🇱 Nacionales', '📍 Regionales', '🧸 Infantiles', '⚽ Deportes', '🎬 Películas y series', '🎭 Cultura', '🌎 Noticias y mundo', '🎵 Música'],
+  destacados: ['📺 Nacionales', '📍 Regionales', '🧸 Infantiles', '⚽ Deportes', '🎬 Películas y series', '🎭 Cultura', '🌎 Noticias y mundo', '🎵 Música'],
   notaGrilla: 'Los canales los entrega el gremio que administra los derechos de transmisión, por eso la grilla puede cambiar.'
 };
 
