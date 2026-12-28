@@ -1,5 +1,5 @@
 // Service worker: permite instalar la página como app y la abre aunque la señal sea débil.
-const CACHE = 'applynet-v9';
+const CACHE = 'applynet-v10';
 const BASE = ['./', 'index.html', 'css/estilos.css', 'js/planes.js', 'js/app.js', 'icons/logo-navy.png', 'icons/icon-192.png', 'manifest.webmanifest', 'pagar.html', 'politica-privacidad.html'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
