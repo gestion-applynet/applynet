@@ -79,5 +79,5 @@ const EMPRESA = {
     ['Viernes', '8:00 a 14:00']
   ],
   /* Pega aquí la URL de la aplicación web de Apps Script (termina en /exec) */
-  urlFormulario: ''
+  urlFormulario: 'https://script.google.com/macros/s/AKfycbxqNpxGA61LUCxcdGvoGb2lhzXaDtkbwWS1XvQzGW4iSwAs8HxUckj4pjx7oNO3o1Ak4w/exec'
 };
