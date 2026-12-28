@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ApplyNet | Internet por fibra óptica en Illapel, Salamanca y el Choapa</title>
+  <meta name="description" content="ApplyNet: internet por fibra óptica simétrica y tráfico ilimitado en Illapel, Salamanca, Huaquén y Valle Alto. Planes con TV, pago en línea y soporte local.">
+  <meta name="theme-color" content="#0a2463">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ApplyNet">
+  <meta property="og:title" content="ApplyNet | Internet por fibra óptica">
+  <meta property="og:description" content="Fibra óptica simétrica, tráfico ilimitado y soporte local en la Provincia del Choapa.">
+  <meta property="og:image" content="icons/icon-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<!-- ===== Barra superior ===== -->
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a href="#inicio" class="logo" aria-label="ApplyNet, inicio">
+      <img src="icons/logo-navy.png" alt="APPLY-NET, Conectando el Choapa" class="logo__img">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#planes">Planes</a>
+      <a href="#tv">TV</a>
+      <a href="#pagar">Cómo pagar</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#soporte">Soporte</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="top__cta">
+      <a class="btn btn--ghost hide-sm" href="#app" data-instalar>Instalar app</a>
+      <a class="btn btn--pay" href="" data-portal target="_blank" rel="noopener">Paga tu cuenta</a>
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== Portada ===== -->
+<section class="hero" id="inicio">
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="tag">Fibra óptica en la Provincia del Choapa</p>
+      <h1>Internet rápido y estable, <span>directo a tu hogar</span></h1>
+      <p class="lead">Velocidad simétrica (la misma de subida y de bajada), tráfico ilimitado y soporte técnico local en Illapel, Salamanca, Huaquén y Valle Alto.</p>
+      <div class="hero__btns">
+        <a class="btn btn--light btn--lg" href="#planes">Ver planes</a>
+        <a class="btn btn--outline-light btn--lg" href="" data-whatsapp="Hola, quiero contratar internet con ApplyNet">Contratar por WhatsApp</a>
+      </div>
+      <ul class="hero__pts">
+        <li>Velocidad simétrica</li>
+        <li>Tráfico ilimitado</li>
+        <li>Sin contratos que te amarren</li>
+      </ul>
+    </div>
+    <div class="hero__card" aria-label="Accesos rápidos para clientes">
+      <p class="hero__card-t">¿Ya eres cliente?</p>
+      <a class="quick" href="" data-portal target="_blank" rel="noopener">
+        <span class="quick__ic" aria-hidden="true">💳</span>
+        <span><b>Pagar mi cuenta</b><small>Con WebPay: débito, crédito o billeteras</small></span>
+      </a>
+      <a class="quick" href="" data-portal target="_blank" rel="noopener">
+        <span class="quick__ic" aria-hidden="true">🧾</span>
+        <span><b>Ver mis boletas</b><small>Revisa tu deuda y descarga comprobantes</small></span>
+      </a>
+      <a class="quick" href="#soporte">
+        <span class="quick__ic" aria-hidden="true">🛠️</span>
+        <span><b>Soporte técnico</b><small>¿Sin internet? Te ayudamos paso a paso</small></span>
+      </a>
+      <a class="quick" href="#app" data-instalar>
+        <span class="quick__ic" aria-hidden="true">📲</span>
+        <span><b>Instalar la app</b><small>Paga desde el inicio de tu celular</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Ventajas ===== -->
+<section class="perks">
+  <div class="wrap perks__grid">
+    <div class="perk"><b>⚡ Simétrica</b><p>Subes archivos y haces videollamadas a la misma velocidad con la que descargas.</p></div>
+    <div class="perk"><b>♾️ Ilimitado</b><p>Sin cuota de tráfico. Usa internet todo lo que necesites.</p></div>
+    <div class="perk"><b>📦 Equipos en comodato</b><p>Los equipos son de la empresa: no pagas arriendo ni su valor.</p></div>
+    <div class="perk"><b>🤝 Soporte local</b><p>Técnicos de la zona y oficinas en Illapel y Salamanca.</p></div>
+  </div>
+</section>
+
+<!-- ===== Planes ===== -->
+<section class="sec" id="planes">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="tag tag--dark">Planes de fibra óptica</p>
+      <h2>Elige tu zona y tu plan</h2>
+      <p class="sub">Los precios cambian según la zona. Todos los planes son de fibra óptica simétrica y con tráfico ilimitado.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Zona" id="tabsZona"></div>
+    <p class="sectores" id="sectores"></p>
+
+    <div class="modo" role="group" aria-label="Tipo de plan">
+      <button class="modo__b is-on" data-modo="internet" aria-pressed="true">Solo internet</button>
+      <button class="modo__b" data-modo="tv" aria-pressed="false">Internet + TV</button>
+    </div>
+    <div class="decos" id="decos" hidden>
+      <span>Decodificadores:</span>
+      <button data-deco="1" class="is-on">1</button><button data-deco="2">2</button><button data-deco="3">3</button><button data-deco="4">4</button>
+    </div>
+
+    <div class="planes" id="planesGrid" aria-live="polite"></div>
+
+    <div class="notas">
+      <p id="notaInstalacion"></p>
+      <p id="notaTv" hidden></p>
+      <p>Toda instalación está sujeta a factibilidad técnica en tu dirección. El día de la instalación se paga el valor de la instalación más los días que quedan del mes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Televisión ===== -->
+<section class="sec sec--tv" id="tv">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="tag">Televisión</p>
+      <h2>Entretención para toda la familia</h2>
+      <p class="sub sub--light" id="tvCanales"></p>
+    </div>
+    <div class="tvgrid">
+      <div class="tvcard">
+        <span class="tvcard__k">¿Ya tienes internet ApplyNet?</span>
+        <h3>Agrega TV a tu plan</h3>
+        <div class="tvprecios" data-tvprecios></div>
+        <p class="tvcard__n" id="tvAdicional"></p>
+        <a class="btn btn--pay btn--full" href="" data-whatsapp="Hola, soy cliente de internet y quiero agregar TV a mi plan. Mi RUT es: ">Agregar TV</a>
+      </div>
+      <div class="tvcard">
+        <span class="tvcard__k">Sin internet</span>
+        <h3>Solo TV</h3>
+        <div class="tvprecios" data-tvprecios></div>
+        <p class="tvcard__n" id="tvSolo"></p>
+        <a class="btn btn--light btn--full" href="" data-whatsapp="Hola, quiero contratar el plan solo TV de ApplyNet.">Contratar solo TV</a>
+      </div>
+      <div class="tvcard tvcard--list">
+        <h3>Algunos de nuestros canales</h3>
+        <ul id="tvDestacados"></ul>
+        <p class="tvcard__n" id="tvGrilla"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cómo pagar ===== -->
+<section class="sec sec--soft" id="pagar">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="tag tag--dark">Pagos</p>
+      <h2>Paga tu cuenta en minutos</h2>
+      <p class="sub">El plan se paga los <b>primeros 5 días de cada mes</b> (mes adelantado).</p>
+    </div>
+    <div class="pay">
+      <div class="pay__main">
+        <h3>Portal de clientes</h3>
+        <ol class="steps">
+          <li>Entra al <a href="" data-portal target="_blank" rel="noopener">portal de clientes</a>.</li>
+          <li><b>Usuario:</b> tu RUT con guion y dígito verificador (ej: 11111111-1).</li>
+          <li><b>Clave:</b> tu RUT sin puntos ni guion (ej: 111111111).</li>
+          <li>Ahí puedes ver tus boletas y pagar con WebPay. Al pagar, tu servicio se reactiva automáticamente.</li>
+        </ol>
+        <div class="pay__btns">
+          <a class="btn btn--pay btn--lg" href="" data-portal target="_blank" rel="noopener">Ir al portal de pago</a>
+        </div>
+        <p class="hint">🔒 Te recomendamos cambiar tu clave después de ingresar por primera vez.</p>
+      </div>
+      <div class="pay__side">
+        <div class="box">
+          <h3>¿Pagaste por transferencia o Caja Vecina?</h3>
+          <p>Es <b>obligatorio</b> enviarnos el comprobante, porque no tenemos otra forma de saber que pagaste. Antes de enviarlo, revisa que el dinero se haya descontado de tu cuenta.</p>
+          <a class="btn btn--wa" href="" data-whatsapp="Hola, envío mi comprobante de pago. Mi RUT es: ">Enviar comprobante por WhatsApp</a>
+        </div>
+        <div class="box">
+          <h3>Pagos por WebPay</h3>
+          <p>Se registran solos y no necesitas enviar comprobante. Solo revisa que el dinero se haya descontado de tu cuenta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== App ===== -->
+<section class="sec" id="app">
+  <div class="wrap app">
+    <div class="app__txt">
+      <p class="tag tag--dark">App ApplyNet</p>
+      <h2>Lleva ApplyNet en tu celular</h2>
+      <p class="sub">Instala nuestra página como app y paga tu cuenta con un toque desde la pantalla de inicio. No ocupa espacio y no necesitas descargarla de una tienda.</p>
+      <button class="btn btn--pay btn--lg" id="btnInstalar" hidden>Instalar app</button>
+      <div class="app__how">
+        <div><b>Android (Chrome)</b><p>Toca <b>Instalar app</b>, o abre el menú ⋮ y elige <b>"Instalar aplicación"</b> o <b>"Agregar a la pantalla principal"</b>.</p></div>
+        <div><b>iPhone (Safari)</b><p>Toca el botón <b>Compartir</b> (cuadro con flecha) y luego <b>"Agregar a inicio"</b>.</p></div>
+      </div>
+      <p class="hint" id="appOk" hidden>✅ Ya tienes la app instalada en este equipo.</p>
+    </div>
+    <div class="app__phone" aria-hidden="true">
+      <div class="phone">
+        <div class="phone__scr">
+          <div class="phone__ic"><img src="icons/icon-192.png" alt=""></div>
+          <p>ApplyNet</p>
+          <div class="phone__btn">💳 Pagar mi cuenta</div>
+          <div class="phone__btn phone__btn--l">🧾 Mis boletas</div>
+          <div class="phone__btn phone__btn--l">💬 WhatsApp</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cobertura ===== -->
+<section class="sec sec--soft" id="cobertura">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="tag tag--dark">Cobertura</p>
+      <h2>Dónde estamos</h2>
+      <p class="sub">¿No ves tu sector? Escríbenos: estamos ampliando la red.</p>
+    </div>
+    <div class="cober" id="cobertura-lista"></div>
+  </div>
+</section>
+
+<!-- ===== Soporte ===== -->
+<section class="sec" id="soporte">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="tag tag--dark">Soporte técnico</p>
+      <h2>¿Sin internet? Revisa esto primero</h2>
+    </div>
+    <div class="sop">
+      <div class="sop__step"><span>1</span><div><b>Mira las luces del equipo de fibra</b><p>Si ves una luz <b>roja</b> (a veces dice LOS), no llega señal por la fibra: escríbenos de inmediato, reiniciar no lo soluciona.</p></div></div>
+      <div class="sop__step"><span>2</span><div><b>Reinicia tus equipos</b><p>Desenchufa el router y el equipo de fibra por 30 segundos, vuelve a enchufarlos y espera 3 a 5 minutos.</p></div></div>
+      <div class="sop__step"><span>3</span><div><b>Revisa que estés al día</b><p>Si tu servicio está suspendido por pago pendiente, se reactiva solo al pagar en el portal.</p></div></div>
+      <div class="sop__step"><span>4</span><div><b>¿Sigue sin funcionar?</b><p>Escríbenos por WhatsApp con tu RUT y te dejamos el caso con un técnico.</p></div></div>
+    </div>
+    <div class="center"><a class="btn btn--wa btn--lg" href="" data-whatsapp="Hola, necesito soporte técnico. Mi RUT es: ">Pedir soporte por WhatsApp</a></div>
+  </div>
+</section>
+
+<!-- ===== Contacto ===== -->
+<section class="sec sec--dark" id="contacto">
+  <div class="wrap contact">
+    <div class="contact__info">
+      <p class="tag">Contacto</p>
+      <h2>Conversemos</h2>
+      <p class="sub sub--light">Déjanos tus datos y te contactamos para cotizar o resolver tu consulta.</p>
+      <div class="ofis" id="oficinas"></div>
+      <div class="horario" id="horario"></div>
+      <p class="contact__line" id="lineaContacto"></p>
+    </div>
+    <form class="form" id="form" novalidate>
+      <h3>Escríbenos</h3>
+      <label>Motivo
+        <select name="motivo" required>
+          <option value="Quiero contratar">Quiero contratar</option>
+          <option value="Cambio de plan">Cambio de plan</option>
+          <option value="Soporte técnico">Soporte técnico</option>
+          <option value="Pagos y boletas">Pagos y boletas</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </label>
+      <div class="form__2">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
+        <label>Teléfono<input name="telefono" required inputmode="tel" autocomplete="tel" placeholder="+56 9"></label>
+      </div>
+      <div class="form__2">
+        <label>Correo<input name="correo" type="email" autocomplete="email"></label>
+        <label>Zona
+          <select name="zona" id="zonaForm"></select>
+        </label>
+      </div>
+      <label>Dirección (para revisar factibilidad)<input name="direccion" autocomplete="street-address"></label>
+      <label>Mensaje<textarea name="mensaje" rows="3"></textarea></label>
+      <input type="text" name="sitio" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--pay btn--lg btn--full" type="submit">Enviar</button>
+      <p class="form__msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a href="#inicio" class="logo"><img src="icons/logo-white.png" alt="APPLY-NET, Conectando el Choapa" class="logo__img logo__img--foot"></a>
+      <p class="foot__legal" id="legal"></p>
+    </div>
+    <div class="foot__links">
+      <a href="#planes">Planes</a>
+      <a href="" data-portal target="_blank" rel="noopener">Portal de clientes</a>
+      <a href="#soporte">Soporte</a>
+      <a href="politica-privacidad.html">Política de privacidad</a>
+    </div>
+  </div>
+  <div class="wrap foot__bottom">
+    <p>© <span id="anio"></span> ApplyNet. Todos los derechos reservados.</p>
+    <p>Para renunciar al servicio, avisa con 30 días de anticipación al correo <span data-correo></span>.</p>
+  </div>
+</footer>
+
+<a class="fab" href="" data-whatsapp="Hola ApplyNet" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c0-.2-.3-.3-.6-.5z"/></svg>
+</a>
+
+<script src="js/planes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
