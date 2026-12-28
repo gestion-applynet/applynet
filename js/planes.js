@@ -40,7 +40,7 @@ const ZONAS = [
   {
     id: 'valle-alto',
     nombre: 'Valle Alto',
-    sectores: 'Valle Alto',
+    sectores: 'Chillepín, Punta Nueva, Coirón, Llimpo, Higuerilla y Panguesillo',
     instalacion: 25000,
     planes: [
       { mb: 200, precio: 25990, tv: [35980, 38980, 41980, 44980] },
