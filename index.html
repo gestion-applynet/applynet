@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css?v=2">
+  <link rel="stylesheet" href="css/estilos.css?v=3">
 </head>
 <body>
 
@@ -47,6 +47,9 @@
 
 <!-- ===== Portada ===== -->
 <section class="hero" id="inicio">
+  <div class="hero__fx" aria-hidden="true">
+    <span class="fibra f1"></span><span class="fibra f2"></span><span class="fibra f3"></span><span class="fibra f4"></span>
+  </div>
   <div class="wrap hero__in">
     <div class="hero__txt">
       <p class="tag">Fibra óptica en la Provincia del Choapa</p>
@@ -61,6 +64,11 @@
         <li>Tráfico ilimitado</li>
         <li>Sin contratos que te amarren</li>
       </ul>
+    </div>
+    <div class="hero__side">
+    <div class="dog dog--hero" aria-hidden="true">
+      <div class="bubble">¡Hola! Soy <b>ApplyDog</b> 🐾<br>tu compañero de conexión</div>
+      <img src="img/applydog-saludando.webp" alt="" width="314" height="420">
     </div>
     <div class="hero__card" aria-label="Accesos rápidos para clientes">
       <p class="hero__card-t">¿Ya eres cliente?</p>
@@ -81,25 +89,33 @@
         <span><b>Instalar la app</b><small>Paga desde el inicio de tu celular</small></span>
       </a>
     </div>
+    </div>
   </div>
 </section>
+
+<!-- ApplyDog corriendo por la fibra -->
+<div class="carrera" aria-hidden="true">
+  <div class="carrera__fibra"><span></span></div>
+  <img class="carrera__dog" src="img/applydog-accion.webp" alt="" width="347" height="420">
+</div>
 
 <!-- ===== Ventajas ===== -->
 <section class="perks">
   <div class="wrap perks__grid">
-    <div class="perk"><b>⚡ Simétrica</b><p>Subes archivos y haces videollamadas a la misma velocidad con la que descargas.</p></div>
-    <div class="perk"><b>♾️ Ilimitado</b><p>Sin cuota de tráfico. Usa internet todo lo que necesites.</p></div>
-    <div class="perk"><b>📦 Equipos en comodato</b><p>Los equipos son de la empresa: no pagas arriendo ni su valor.</p></div>
-    <div class="perk"><b>🤝 Soporte local</b><p>Técnicos de la zona y oficinas en Illapel y Salamanca.</p></div>
+    <div class="perk reveal"><b>⚡ Simétrica</b><p>Subes archivos y haces videollamadas a la misma velocidad con la que descargas.</p></div>
+    <div class="perk reveal"><b>♾️ Ilimitado</b><p>Sin cuota de tráfico. Usa internet todo lo que necesites.</p></div>
+    <div class="perk reveal"><b>📦 Equipos en comodato</b><p>Los equipos son de la empresa: no pagas arriendo ni su valor.</p></div>
+    <div class="perk reveal"><b>🤝 Soporte local</b><p>Técnicos de la zona y oficinas en Illapel y Salamanca.</p></div>
   </div>
 </section>
 
 <!-- ===== Planes ===== -->
 <section class="sec" id="planes">
   <div class="wrap">
-    <div class="sec__head">
+    <div class="sec__head sec__head--dog">
       <p class="tag tag--dark">Planes de fibra óptica</p>
       <h2>Elige tu zona y tu plan</h2>
+      <img class="dog dog--side dog--left reveal" src="img/applydog-celebrando.webp" alt="" width="336" height="420" aria-hidden="true">
       <p class="sub">Los precios cambian según la zona. Todos los planes son de fibra óptica simétrica y con tráfico ilimitado.</p>
     </div>
 
@@ -128,27 +144,28 @@
 <!-- ===== Televisión ===== -->
 <section class="sec sec--tv" id="tv">
   <div class="wrap">
-    <div class="sec__head">
+    <div class="sec__head sec__head--dog">
       <p class="tag">Televisión</p>
       <h2>Entretención para toda la familia</h2>
+      <img class="dog dog--side dog--right reveal" src="img/applydog-ok.webp" alt="" width="288" height="420" aria-hidden="true">
       <p class="sub sub--light" id="tvCanales"></p>
     </div>
     <div class="tvgrid">
-      <div class="tvcard">
+      <div class="tvcard reveal">
         <span class="tvcard__k">¿Ya tienes internet ApplyNet?</span>
         <h3>Agrega TV a tu plan</h3>
         <div class="tvprecios" data-tvprecios></div>
         <p class="tvcard__n" id="tvAdicional"></p>
         <a class="btn btn--pay btn--full" href="" data-whatsapp="Hola, soy cliente de internet y quiero agregar TV a mi plan. Mi RUT es: ">Agregar TV</a>
       </div>
-      <div class="tvcard">
+      <div class="tvcard reveal">
         <span class="tvcard__k">Sin internet</span>
         <h3>Solo TV</h3>
         <div class="tvprecios" data-tvprecios></div>
         <p class="tvcard__n" id="tvSolo"></p>
         <a class="btn btn--light btn--full" href="" data-whatsapp="Hola, quiero contratar el plan solo TV de ApplyNet.">Contratar solo TV</a>
       </div>
-      <div class="tvcard tvcard--list">
+      <div class="tvcard reveal tvcard--list">
         <h3>Algunos de nuestros canales</h3>
         <ul id="tvDestacados"></ul>
         <p class="tvcard__n" id="tvGrilla"></p>
@@ -166,7 +183,7 @@
       <p class="sub">El plan se paga los <b>primeros 5 días de cada mes</b> (mes adelantado).</p>
     </div>
     <div class="pay">
-      <div class="pay__main">
+      <div class="pay__main reveal">
         <h3>Portal de clientes</h3>
         <ol class="steps">
           <li>Entra al <a href="" data-portal target="_blank" rel="noopener">portal de clientes</a>.</li>
@@ -180,12 +197,12 @@
         <p class="hint">🔒 Te recomendamos cambiar tu clave después de ingresar por primera vez.</p>
       </div>
       <div class="pay__side">
-        <div class="box">
+        <div class="box reveal">
           <h3>¿Pagaste por transferencia o Caja Vecina?</h3>
           <p>Es <b>obligatorio</b> enviarnos el comprobante, porque no tenemos otra forma de saber que pagaste. Antes de enviarlo, revisa que el dinero se haya descontado de tu cuenta.</p>
           <a class="btn btn--wa" href="" data-whatsapp="Hola, envío mi comprobante de pago. Mi RUT es: ">Enviar comprobante por WhatsApp</a>
         </div>
-        <div class="box">
+        <div class="box reveal">
           <h3>Pagos por WebPay</h3>
           <p>Se registran solos y no necesitas enviar comprobante. Solo revisa que el dinero se haya descontado de tu cuenta.</p>
         </div>
@@ -209,6 +226,7 @@
       <p class="hint" id="appOk" hidden>✅ Ya tienes la app instalada en este equipo.</p>
     </div>
     <div class="app__phone" aria-hidden="true">
+      <img class="dog dog--phone reveal" src="img/applydog-conectado.webp" alt="" width="264" height="352">
       <div class="phone">
         <div class="phone__scr">
           <div class="phone__ic"><img src="icons/icon-192.png" alt=""></div>
@@ -225,9 +243,10 @@
 <!-- ===== Cobertura ===== -->
 <section class="sec sec--soft" id="cobertura">
   <div class="wrap">
-    <div class="sec__head">
+    <div class="sec__head sec__head--dog">
       <p class="tag tag--dark">Cobertura</p>
       <h2>Dónde estamos</h2>
+      <img class="dog dog--side dog--left dog--small reveal" src="img/applydog-tierna.webp" alt="" width="399" height="346" aria-hidden="true">
       <p class="sub">¿No ves tu sector? Escríbenos: estamos ampliando la red.</p>
     </div>
     <div class="cober" id="cobertura-lista"></div>
@@ -237,15 +256,16 @@
 <!-- ===== Soporte ===== -->
 <section class="sec" id="soporte">
   <div class="wrap">
-    <div class="sec__head">
+    <div class="sec__head sec__head--dog">
       <p class="tag tag--dark">Soporte técnico</p>
       <h2>¿Sin internet? Revisa esto primero</h2>
+      <img class="dog dog--side dog--right reveal" src="img/applydog-tecnico.webp" alt="" width="276" height="420" aria-hidden="true">
     </div>
     <div class="sop">
-      <div class="sop__step"><span>1</span><div><b>Mira las luces del equipo de fibra</b><p>Si ves una luz <b>roja</b> (a veces dice LOS), no llega señal por la fibra: escríbenos de inmediato, reiniciar no lo soluciona.</p></div></div>
-      <div class="sop__step"><span>2</span><div><b>Reinicia tus equipos</b><p>Desenchufa el router y el equipo de fibra por 30 segundos, vuelve a enchufarlos y espera 3 a 5 minutos.</p></div></div>
-      <div class="sop__step"><span>3</span><div><b>Revisa que estés al día</b><p>Si tu servicio está suspendido por pago pendiente, se reactiva solo al pagar en el portal.</p></div></div>
-      <div class="sop__step"><span>4</span><div><b>¿Sigue sin funcionar?</b><p>Escríbenos por WhatsApp con tu RUT y te dejamos el caso con un técnico.</p></div></div>
+      <div class="sop__step reveal"><span>1</span><div><b>Mira las luces del equipo de fibra</b><p>Si ves una luz <b>roja</b> (a veces dice LOS), no llega señal por la fibra: escríbenos de inmediato, reiniciar no lo soluciona.</p></div></div>
+      <div class="sop__step reveal"><span>2</span><div><b>Reinicia tus equipos</b><p>Desenchufa el router y el equipo de fibra por 30 segundos, vuelve a enchufarlos y espera 3 a 5 minutos.</p></div></div>
+      <div class="sop__step reveal"><span>3</span><div><b>Revisa que estés al día</b><p>Si tu servicio está suspendido por pago pendiente, se reactiva solo al pagar en el portal.</p></div></div>
+      <div class="sop__step reveal"><span>4</span><div><b>¿Sigue sin funcionar?</b><p>Escríbenos por WhatsApp con tu RUT y te dejamos el caso con un técnico.</p></div></div>
     </div>
     <div class="center"><a class="btn btn--wa btn--lg" href="" data-whatsapp="Hola, necesito soporte técnico. Mi RUT es: ">Pedir soporte por WhatsApp</a></div>
   </div>
@@ -261,6 +281,10 @@
       <div class="ofis" id="oficinas"></div>
       <div class="horario" id="horario"></div>
       <p class="contact__line" id="lineaContacto"></p>
+      <div class="dog dog--contact reveal" aria-hidden="true">
+        <div class="bubble bubble--dark">¡Escríbenos por WhatsApp! 📲</div>
+        <img src="img/applydog-whatsapp.webp" alt="" width="341" height="420">
+      </div>
     </div>
     <form class="form" id="form" novalidate>
       <h3>Escríbenos</h3>
@@ -313,11 +337,12 @@
   </div>
 </footer>
 
+<span class="fab__tip" id="fabTip">¿Te ayudamos? 🐾</span>
 <a class="fab" href="" data-whatsapp="Hola ApplyNet" aria-label="Escríbenos por WhatsApp">
   <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c0-.2-.3-.3-.6-.5z"/></svg>
 </a>
 
-<script src="js/planes.js?v=2"></script>
-<script src="js/app.js?v=2"></script>
+<script src="js/planes.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>
