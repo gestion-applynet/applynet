@@ -130,3 +130,18 @@
   $$('[data-instalar]').forEach(a => a.addEventListener('click', instalar));
   window.addEventListener('appinstalled', () => { $('#appOk').hidden = false; btnInst.hidden = true; });
 })();
+
+/* ===== Animaciones: aparición al hacer scroll + globo del botón WhatsApp ===== */
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visible')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visible'); io.unobserve(en.target);} });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e,i){ e.style.transitionDelay=((i%4)*90)+'ms'; io.observe(e); });
+  // planes se dibujan por JS: observarlos también
+  var grid=document.getElementById('planesGrid')||document.querySelector('.plans');
+  if(grid){ new MutationObserver(function(){ grid.querySelectorAll('.plan:not(.visible)').forEach(function(p,i){p.classList.add('reveal');p.style.transitionDelay=(i*100)+'ms';requestAnimationFrame(function(){requestAnimationFrame(function(){p.classList.add('visible')})});}); }).observe(grid,{childList:true}); }
+  var tip=document.getElementById('fabTip');
+  if(tip){ setTimeout(function(){tip.classList.add('show'); setTimeout(function(){tip.classList.remove('show')},5000);},6000); }
+})();
