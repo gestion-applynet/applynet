@@ -286,3 +286,35 @@ a{color:var(--blue)}
 @media (prefers-reduced-motion:reduce){.fibra,.carrera,.fab__tip{display:none}.dog img,.dog--side,.fab,.btn--pay::after,[data-portal].btn::after{animation:none!important}.reveal{opacity:1;transform:none}.bubble{opacity:1;animation:none}}
 .bubble{z-index:3}
 .dog--contact .bubble{left:80%;top:10%;min-width:170px;background:#fff;color:var(--navy);border-radius:16px 16px 16px 4px}
+
+/* ===== Canela y Thor, guías ===== */
+.dog--hero{width:min(330px,80%);display:flex;align-items:flex-end;justify-content:center}
+.dog--hero img{width:58%}
+.dog--hero .duo__thor{width:48%;margin-left:-14%;animation:entrar 1s .35s cubic-bezier(.2,1.4,.4,1) both,flotar 3.6s ease-in-out 1.6s infinite}
+.guia{position:absolute;bottom:-30px;width:170px;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:2}
+.guia img{width:118px;height:auto;filter:drop-shadow(0 10px 14px rgba(10,36,99,.25));transform-origin:50% 95%}
+.guia.visible img{animation:saludo 2.8s ease-in-out .4s infinite}
+.guia--left{left:-200px}.guia--right{right:-200px}
+.guia__txt{background:#fff;color:var(--navy);font-size:13px;line-height:1.35;text-align:left;padding:8px 11px;border-radius:14px;box-shadow:0 8px 22px rgba(10,36,99,.16);border:1px solid #e3ebff}
+.guia--left .guia__txt{border-bottom-left-radius:4px}.guia--right .guia__txt{border-bottom-right-radius:4px}
+.sec--tv .guia__txt{border-color:transparent}
+.dog--contact{width:260px;display:flex;align-items:flex-end}
+.dog--contact img{width:54%}
+.dog--contact .ct__thor{width:46%;margin-left:-6%;animation-delay:.8s}
+.dog--contact .bubble{left:auto;right:-30%;top:-8%}
+@media (max-width:1240px){
+  .guia{position:static;flex-direction:row;width:auto;max-width:440px;margin:16px auto 0;gap:10px}
+  .guia img{width:64px;order:-1}
+  .guia__txt{border-radius:14px 14px 14px 4px!important}
+}
+@media (max-width:620px){.dog--hero{width:220px}.dog--contact{width:210px}.dog--contact .bubble{right:-20%}}
+@media (prefers-reduced-motion:reduce){.guia img,.dog--hero .duo__thor{animation:none!important}}
+@media (min-width:1241px){.guia{bottom:auto;top:-24px}}
+@media (min-width:1241px){
+  .guia{flex-direction:row;align-items:flex-end;width:270px;top:-10px}
+  .guia img{width:96px}
+  .guia__txt{flex:1}
+  .guia--left{left:-262px}.guia--right{right:-262px;flex-direction:row-reverse}
+  .guia--left .guia__txt{border-radius:14px 14px 4px 14px}
+  .guia--right .guia__txt{border-radius:14px 14px 14px 4px}
+}
