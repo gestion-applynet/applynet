@@ -14,7 +14,7 @@
 Mientras no esté conectado, el formulario abre WhatsApp con los datos escritos.
 
 ## Cambiar precios, zonas, teléfonos u horario
-Todo está en `js/planes.js`. No hay que tocar el resto.
+Todo está en `js/planes.js`. Después de cambiarlo, en `index.html` sube el número de `planes.js?v=2` (a v=3, v=4…) para que los celulares carguen la versión nueva al tiro.
 
 ## Logo
 El logo (`icons/logo-navy.png`, `icons/logo-white.png`) y los íconos de la app (`icons/*.png`) son los oficiales de APPLY-NET. Si cambian, reemplázalos
